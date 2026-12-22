@@ -4,6 +4,7 @@ type: text/vnd.tiddlywiki
 
 Full change log  https://kookma.github.io/TW-Favorites/#ChangeLog
 
+* ''4.9.2+nikorion'' — 2026.12.22 — nikorion fork. The add and remove button follows the wiki language (English, French). The caption of the remove button is no longer the placeholder "Caption/Remove".  
 * ''4.9.0'' — 2025.07.07 — Updated to TiddlyWiki 5.3.7.  
 * ''4.8.6'' — 2024.07.16 — Updated to TiddlyWiki 5.3.5 with minor fixes.  
 * ''4.8.1'' — 2022.12.17 — Updated to TiddlyWiki 5.2.4; added support for customizable item link titles.  

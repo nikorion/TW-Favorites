@@ -1,6 +1,6 @@
 {
     "title": "$:/plugins/kookma/favorites",
-    "version": "4.9.1",
+    "version": "4.9.2+nikorion",
     "stability": "STABILITY_2_STABLE",
     "name": "Favorites",
     "description": "Create favorites, organize in folders",

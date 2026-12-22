@@ -1,5 +1,5 @@
-caption: {{$:/plugins/kookma/favorites/images/heart}} {{$:/language/Buttons/Favorites/Caption/Add}}
-description: {{$:/language/Buttons/Favorites/Hint/Add}}
+caption: {{$:/plugins/kookma/favorites/images/heart}} <<favorites-lingo-text "Buttons/Caption/Add">>
+description: <<favorites-lingo-text "Buttons/Hint/Add">>
 list-after: $:/core/ui/Buttons/info
 tags: $:/tags/ViewToolbar
 title: $:/plugins/kookma/favorites/ui/buttons/add-remove
@@ -17,7 +17,7 @@ type: text/vnd.tiddlywiki
 <span class="$class$">{{$:/plugins/kookma/favorites/images/heart}}</span>
 </$list>
 <$list filter='[<tv-config-toolbar-text>match[yes]]'>
-<span class='tc-btn-text'><$text text={{$:/language/Buttons/Favorites/Caption/Add}}/></span>
+<span class='tc-btn-text'><$text text=<<favorites-lingo-text "Buttons/Caption/Add">>/></span>
 </$list>
 \end
 
@@ -25,7 +25,7 @@ type: text/vnd.tiddlywiki
 \define btn-add-to-favorites()
 \whitespace trim
  <$button 
-   tooltip={{$:/language/Buttons/Favorites/Hint/Add}} aria-label={{$:/language/Buttons/Favorites/Caption/Add}} 
+   tooltip=<<favorites-lingo-text "Buttons/Hint/Add">> aria-label=<<favorites-lingo-text "Buttons/Caption/Add">> 
    class=<<tv-config-toolbar-class>>>
      <$action-listops $tiddler=<<recentlyAdded>> $field='list'  $subfilter=<<add-this-tiddler>>/>
 		 <$macrocall $name="show-favorites-button" class="notselected"/>
@@ -35,7 +35,7 @@ type: text/vnd.tiddlywiki
 \define btn-remove-from-favorites()
 \whitespace trim
  <$button 
-   tooltip={{$:/language/Buttons/Favorites/Hint/Remove}} aria-label={{$:/language/Buttons/Favorites/Caption/Remove}} 
+   tooltip=<<favorites-lingo-text "Buttons/Hint/Remove">> aria-label=<<favorites-lingo-text "Buttons/Caption/Remove">> 
    class=<<tv-config-toolbar-class>> >
      <$action-listops $tiddler={{{[subfilter<folders>contains<currentTiddler>limit[1]]}}} $field='list' $subfilter=<<remove-this-tiddler>>/>
 		 <$macrocall $name="show-favorites-button" class="selected"/>

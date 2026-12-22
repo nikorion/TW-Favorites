@@ -1,0 +1,12 @@
+title: $:/plugins/kookma/favorites/language/lingo
+tags: $:/tags/Global
+
+<!--
+Returns the raw text of an interface string in the wiki language, with a fallback
+to en-GB, then to the key. A function, so that it also works in an attribute.
+The strings are shadow tiddlers: test them with get[text], never is[tiddler].
+-->
+
+\function favorites-lingo-text(title)
+[[$:/language]get[text]get[name]else[en-GB]addprefix[$:/plugins/kookma/favorites/language/]addsuffix[/]addsuffix<title>get[text]] :else[[$:/plugins/kookma/favorites/language/en-GB/]addsuffix<title>get[text]] :else[<title>]
+\end favorites-lingo-text
